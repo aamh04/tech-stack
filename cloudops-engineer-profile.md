@@ -1,12 +1,8 @@
 # Anu Mohan — CloudOps Engineer
 
-**AWS · Linux · Terraform · GitAction · Kubernetes**
 
-Infrastructure professional with 13 years of Linux administration experience, moving into cloud operations and DevOps. I focus on keeping cloud environments reliable, secure, and cost-effective through monitoring, automation, and Infrastructure as Code. MBA with a specialization in IT Operations.
-
----
-
-## Roles and Responsibilities
+## Roles - Responsibilities - Skillsets 
+---------------------------------------
 
 ### 1. Deployment and Provisioning
 - Provision AWS infrastructure (EC2, VPC, subnets, security groups, S3, RDS, ELB, ECS, EKS, Fargate) using Terraform and CloudFormation
